@@ -24,6 +24,8 @@ Proveer un API REST (`POST /register`) que reciba los datos de un ciudadano en J
 | Nombre | Correo institucional |
 |--------|----------------------|
 | Laura Vanesa Reyes | laurareyma@unisabana.edu.co |
+| María Alejandra Cabrera | mariacabre@unisabana.edu.co |
+| Juan Esteban Ramírez Hermosa | juanramher@unisabana.edu.co | 
 
 ## Navegación del Wiki
 
